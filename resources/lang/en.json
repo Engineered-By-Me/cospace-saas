@@ -1,0 +1,71 @@
+{
+    "Dashboard": "Dashboard",
+    "Available Spaces": "Available Spaces",
+    "My Bookings": "My Bookings",
+    "Profile": "Profile",
+    "Log Out": "Log Out",
+    "Spaces Title": "Available Workspaces & Meeting Rooms",
+    "Space Type": "Space Type",
+    "Capacity": "Capacity",
+    "people": "people",
+    "Price": "Price",
+    "per hour": "per hour",
+    "Book Now": "Book Now",
+    "meeting_room": "Meeting Room",
+    "private_desk": "Private Desk",
+    "hot_desk": "Hot Desk",
+        "Hero Title": "CoSpace Platform for Shared Workspace Management",
+    "Hero Subtitle": "Book your private office, upcoming meeting room, or dynamic hot desk in a glance with maximum uptime and strict time-conflict protection.",
+    "Browse Spaces Button": "Browse Available Spaces Now 🏢",
+    "Login Button": "Login to Your Journey 🔑",
+    "Confirm Booking For": "Confirm Booking For",
+    "Price Per Hour": "Price Per Hour",
+    "Booking Start Date & Time": "Booking Start Date & Time",
+    "Booking End Date & Time": "Booking End Date & Time",
+    "Confirm Instant Booking": "Confirm Instant Booking",
+    "Booking Success Message": "Your booking has been confirmed successfully! Total Price: :price EUR for :hours hour(s).",
+    "Space Already Booked Message": "Sorry, this space is already booked during the selected time! Please choose another time.",
+    
+    "My Bookings Title": "My Bookings & Workspaces",
+    "No Bookings Found": "You haven't booked any workspace yet.",
+    "Browse Spaces Now": "Browse Available Spaces Now 🏢",
+    "Space Name": "Space Name",
+    "Start Time": "Start Time",
+    "End Time": "End Time",
+    "Total Cost": "Total Cost",
+    "Booking Status": "Booking Status",
+    "Invoice": "Invoice",
+    "Download Invoice": "Download Invoice 📄",
+    "confirmed": "Confirmed",
+    "Welcome Message": "Welcome back to your workspace community!",
+    "Logged In Alert": "You are successfully logged in.",
+    "Quick Action": "Quick Action",
+    "Go To Spaces": "Go to Workspaces Dashboard →",
+    "Add New Space Title": "Add New Workspace 🏢",
+    "Space Name Label": "Workspace or Room Name:",
+    "Space Name Placeholder": "e.g. VIP Conference Hall",
+    "Space Type Label": "Space Type:",
+    "Price Per Hour Label": "Price Per Hour (EUR):",
+    "Capacity Label": "Capacity (People):",
+    "Save Space Button": "Save & Launch Space Instantly 🚀",
+    "Back to Public Spaces": "← Back to Public Workspaces",
+    "Space Added Success Message": "The new workspace has been launched successfully! 🎉",
+    "Admin Dashboard Title": "Workspace Management Control Panel",
+    "Add Space Button": "Add New Workspace ➕",
+    "Actions": "Actions",
+    "Edit": "Edit 📝",
+    "Delete": "Delete 🗑️",
+    "Edit Space Title": "Edit Workspace Details 📝",
+    "Update Space Button": "Update Workspace Data 🔄",
+    "Space Updated Successfully": "Workspace data has been updated successfully! 🔄",
+    "Space Deleted Successfully": "Workspace has been permanently removed! 🗑️"
+
+
+}
+
+
+
+
+
+
+
